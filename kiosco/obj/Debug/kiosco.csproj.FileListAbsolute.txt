@@ -1,0 +1,330 @@
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\kiosco.exe.config
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\kiosco.exe
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\kiosco.pdb
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\Google.Protobuf.dll
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\MySql.Data.dll
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\System.Buffers.dll
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\System.IO.Pipelines.dll
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\System.Memory.dll
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\ZstdSharp.dll
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\Google.Protobuf.pdb
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\Google.Protobuf.xml
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\MySql.Data.xml
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\System.Buffers.xml
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\System.IO.Pipelines.xml
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\System.Memory.xml
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\d19je\source\repos\kiosco\kiosco\obj\Debug\kiosco.csproj.AssemblyReference.cache
+C:\Users\d19je\source\repos\kiosco\kiosco\obj\Debug\kiosco.Properties.Resources.resources
+C:\Users\d19je\source\repos\kiosco\kiosco\obj\Debug\kiosco.csproj.GenerateResource.cache
+C:\Users\d19je\source\repos\kiosco\kiosco\obj\Debug\kiosco.csproj.CoreCompileInputs.cache
+C:\Users\d19je\source\repos\kiosco\kiosco\obj\Debug\kiosco.csproj.Up2Date
+C:\Users\d19je\source\repos\kiosco\kiosco\obj\Debug\kiosco.exe
+C:\Users\d19je\source\repos\kiosco\kiosco\obj\Debug\kiosco.pdb
+C:\Users\d19je\source\repos\kiosco\kiosco\obj\Debug\kiosco.Form1.resources
+C:\Users\d19je\source\repos\kiosco\kiosco\obj\Debug\kiosco.FormAdmin.resources
+C:\Users\d19je\source\repos\kiosco\kiosco\obj\Debug\kiosco.FormCajero.resources
+C:\Users\d19je\source\repos\kiosco\kiosco\obj\Debug\kiosco.FormCategorias.resources
+C:\Users\d19je\source\repos\kiosco\kiosco\obj\Debug\kiosco.FormPersonas.resources
+C:\Users\d19je\source\repos\kiosco\kiosco\obj\Debug\kiosco.FormUsuarios.resources
+C:\Users\d19je\source\repos\kiosco\kiosco\obj\Debug\kiosco.FormProductos.resources
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\kiosco.exe.config
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\kiosco.exe
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\kiosco.pdb
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\Google.Protobuf.dll
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\MySql.Data.dll
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Buffers.dll
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Memory.dll
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\ZstdSharp.dll
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\Google.Protobuf.pdb
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\Google.Protobuf.xml
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\MySql.Data.xml
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Buffers.xml
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Memory.xml
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.csproj.AssemblyReference.cache
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.Form1.resources
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.FormAdmin.resources
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.FormCajero.resources
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.FormCategorias.resources
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.FormPersonas.resources
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.FormProductos.resources
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.FormUsuarios.resources
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.Properties.Resources.resources
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.csproj.GenerateResource.cache
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.csproj.CoreCompileInputs.cache
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.csproj.Up2Date
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.exe
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.pdb
+C:\Users\Loana\Desktop\Kiosco programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.FormCompras.resources
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\ClosedXML.dll
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\ClosedXML.Parser.dll
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\ExcelNumberFormat.dll
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\itextsharp.dll
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\RBush.dll
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\SixLabors.Fonts.dll
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\ClosedXML.pdb
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\ClosedXML.xml
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\ClosedXML.Parser.xml
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\ExcelNumberFormat.xml
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\itextsharp.xml
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\RBush.xml
+C:\Users\d19je\source\repos\kiosco\kiosco\bin\Debug\SixLabors.Fonts.xml
+C:\Users\d19je\source\repos\kiosco\kiosco\obj\Debug\kiosco.FormCompras.resources
+C:\Users\d19je\source\repos\kiosco\kiosco\obj\Debug\kiosco.FormReporteCompras.resources
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\kiosco.exe.config
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\kiosco.exe
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\kiosco.pdb
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ClosedXML.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ClosedXML.Parser.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ExcelNumberFormat.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Google.Protobuf.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\itextsharp.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\MySql.Data.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\RBush.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\SixLabors.Fonts.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Buffers.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\System.IO.Pipelines.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Memory.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ZstdSharp.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ClosedXML.pdb
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ClosedXML.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ClosedXML.Parser.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ExcelNumberFormat.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Google.Protobuf.pdb
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Google.Protobuf.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\itextsharp.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\MySql.Data.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\RBush.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\SixLabors.Fonts.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Buffers.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\System.IO.Pipelines.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Memory.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.csproj.AssemblyReference.cache
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.Form1.resources
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.FormAdmin.resources
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.FormCajero.resources
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.FormCategorias.resources
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.FormCompras.resources
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.FormPersonas.resources
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.FormProductos.resources
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.FormReporteCompras.resources
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.FormReporteVentas.resources
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.FormUsuarios.resources
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.FormVentas.resources
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.Properties.Resources.resources
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.csproj.GenerateResource.cache
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.csproj.CoreCompileInputs.cache
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.csproj.Up2Date
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.exe
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.pdb
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\EPPlus.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\EPPlus.Interfaces.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Security.Cryptography.Xml.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\EPPlus.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Security.Cryptography.Xml.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.FormCuentaCorriente.resources
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.FormRetiros.resources
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.FormAbrirCaja.resources
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.FormCierreCaja.resources
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Microsoft.TestPlatform.AdapterUtilities.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\es\MSTestAdapter.PlatformServices.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\MSTest.TestAdapter.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\MSTestAdapter.PlatformServices.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Castle.Core.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Microsoft.ApplicationInsights.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Microsoft.Testing.Extensions.MSBuild.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Microsoft.Testing.Extensions.Telemetry.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Microsoft.Testing.Extensions.TrxReport.Abstractions.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Microsoft.Testing.Extensions.VSTestBridge.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Microsoft.Testing.Platform.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Microsoft.TestPlatform.CoreUtilities.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Microsoft.TestPlatform.PlatformAbstractions.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Moq.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\MSTest.TestFramework.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\MSTest.TestFramework.Extensions.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Collections.Immutable.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Reflection.Metadata.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Castle.Core.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Microsoft.ApplicationInsights.pdb
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Microsoft.ApplicationInsights.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Microsoft.Testing.Extensions.MSBuild.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Microsoft.Testing.Extensions.Telemetry.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Microsoft.Testing.Extensions.TrxReport.Abstractions.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Microsoft.Testing.Extensions.VSTestBridge.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\Microsoft.Testing.Platform.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\MSTest.TestFramework.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\MSTest.TestFramework.Extensions.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Collections.Immutable.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\System.Reflection.Metadata.xml
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\cs\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\de\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\es\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\fr\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\it\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ja\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ko\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\pl\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\pt-BR\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ru\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\tr\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\zh-Hans\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\zh-Hant\Microsoft.Testing.Extensions.MSBuild.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\cs\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\de\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\es\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\fr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\it\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ja\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ko\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\pl\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\pt-BR\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ru\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\tr\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\zh-Hans\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\zh-Hant\Microsoft.Testing.Extensions.Telemetry.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\cs\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\de\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\es\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\fr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\it\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ja\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ko\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\pl\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\pt-BR\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ru\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\tr\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\zh-Hans\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\zh-Hant\Microsoft.Testing.Extensions.VSTestBridge.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\cs\Microsoft.Testing.Platform.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\de\Microsoft.Testing.Platform.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\es\Microsoft.Testing.Platform.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\fr\Microsoft.Testing.Platform.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\it\Microsoft.Testing.Platform.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ja\Microsoft.Testing.Platform.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ko\Microsoft.Testing.Platform.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\pl\Microsoft.Testing.Platform.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\pt-BR\Microsoft.Testing.Platform.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ru\Microsoft.Testing.Platform.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\tr\Microsoft.Testing.Platform.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\zh-Hans\Microsoft.Testing.Platform.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\zh-Hant\Microsoft.Testing.Platform.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\cs\MSTest.TestFramework.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\de\MSTest.TestFramework.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\es\MSTest.TestFramework.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\fr\MSTest.TestFramework.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\it\MSTest.TestFramework.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ja\MSTest.TestFramework.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ko\MSTest.TestFramework.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\pl\MSTest.TestFramework.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\pt-BR\MSTest.TestFramework.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\ru\MSTest.TestFramework.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\tr\MSTest.TestFramework.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\zh-Hans\MSTest.TestFramework.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\bin\Debug\zh-Hant\MSTest.TestFramework.resources.dll
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.gentestingplatformentrypointinputcache.cache
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.genautoregisteredextensionsinputcache.cache
+C:\Users\lauta\OneDrive\Escritorio\3ro\Programacion III\kiosco\kiosco\kiosco\obj\Debug\kiosco.formGestionPrecio.resources

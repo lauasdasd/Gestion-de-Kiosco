@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "kiosco", "kiosco\kiosco.csproj", "{053EF23E-62BA-4FC7-935B-AADD8524A86E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kiosco_Pruebas", "Kiosco_Pruebas\Kiosco_Pruebas.csproj", "{04D17C86-184C-4837-A7E4-C93EFCAFB992}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{053EF23E-62BA-4FC7-935B-AADD8524A86E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{053EF23E-62BA-4FC7-935B-AADD8524A86E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{053EF23E-62BA-4FC7-935B-AADD8524A86E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{053EF23E-62BA-4FC7-935B-AADD8524A86E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{04D17C86-184C-4837-A7E4-C93EFCAFB992}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04D17C86-184C-4837-A7E4-C93EFCAFB992}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04D17C86-184C-4837-A7E4-C93EFCAFB992}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04D17C86-184C-4837-A7E4-C93EFCAFB992}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {180437F1-0528-4A15-B831-CD114113D341}
+	EndGlobalSection
+EndGlobal
